@@ -1,0 +1,64 @@
+{
+    "angestellte": [
+        {
+            "einsatzbereich": "Wildtierbeobachtung",
+            "gehalt": 3200,
+            "nachname": "Mustermann",
+            "personalnummer": 101,
+            "revier": "Nord",
+            "stundenzahl": 40,
+            "typ": "Ranger",
+            "vorname": "Max"
+        },
+        {
+            "abteilung": "Besucherzentrum",
+            "buero": "B12",
+            "gehalt": 2800,
+            "nachname": "Müller",
+            "personalnummer": 102,
+            "stundenzahl": 38,
+            "typ": "Verwaltung",
+            "vorname": "Anna"
+        },
+        {
+            "einsatzbereich": "B23",
+            "gehalt": 1300,
+            "nachname": "Hien Dao",
+            "personalnummer": 33,
+            "revier": "23",
+            "stundenzahl": 40,
+            "typ": "Ranger",
+            "vorname": "Long"
+        },
+        {
+            "abteilung": "4302B",
+            "buero": "B340",
+            "gehalt": 1200,
+            "nachname": "Verwaltung 3rd",
+            "personalnummer": 3423,
+            "stundenzahl": 34,
+            "typ": "Verwaltung",
+            "vorname": "Test"
+        },
+        {
+            "anzahlStudien": 33,
+            "fachgebiet": "STEIN",
+            "gehalt": 1,
+            "nachname": "Weißmann",
+            "personalnummer": 322,
+            "stundenzahl": 300,
+            "typ": "Wissenschaftler",
+            "vorname": "Heshce"
+        },
+        {
+            "anzahlStudien": 1,
+            "fachgebiet": "IT",
+            "gehalt": 20,
+            "nachname": "Test",
+            "personalnummer": 2034,
+            "stundenzahl": 2,
+            "typ": "Wissenschaftler",
+            "vorname": "Wissenschaflter "
+        }
+    ]
+}

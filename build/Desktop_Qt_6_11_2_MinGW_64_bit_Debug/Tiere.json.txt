@@ -1,0 +1,67 @@
+{
+"spezies": [
+{
+"typ": "Saeugetier",
+"bezeichnung": "Wolf",
+"anzahl": 12,
+"gefaehrdet": true,
+"raubtier": true,
+"rudelTier": true{
+  "spezies": [
+    {
+      "typ": "Saeugetier",
+      "bezeichnung": "Wolf",
+      "anzahl": 12,
+      "gefaehrdet": true,
+      "raubtier": true,
+      "rudelTier": true,
+      "tragzeit": 63,
+      "durchschnittsgewicht": 38.5
+    },
+    {
+      "typ": "Vogel",
+      "bezeichnung": "Adler",
+      "anzahl": 5,
+      "gefaehrdet": false,
+      "raubtier": true,
+      "zugvogel": false,
+      "flugreichweite": 300.0,
+      "fluegelspannweite": 2.1
+    },
+    {
+      "typ": "Reptil",
+      "bezeichnung": "Eidechse",
+      "anzahl": 20,
+      "gefaehrdet": false,
+      "raubtier": false,
+      "giftig": false,
+      "optimaleTemperatur": 28.5,
+      "wechselwarm": true
+    }
+  ]
+},
+"tragzeit": 63,
+"durchschnittsgewicht": 38.5
+},
+{
+"typ": "Vogel",
+"bezeichnung": "Adler",
+"anzahl": 5,
+"gefaehrdet": false,
+"raubtier": true,
+"zugvogel": false,
+"flugreichweite": 300.0,
+"fluegelspannweite": 2.1
+},
+{
+"typ": "Reptil",
+"bezeichnung": "Eidechse",
+"anzahl": 20,
+"gefaehrdet": false,
+"raubtier": false,
+"giftig": false,
+"optimaleTemperatur": 28.5,
+"wechselwarm": true
+}
+]
+}

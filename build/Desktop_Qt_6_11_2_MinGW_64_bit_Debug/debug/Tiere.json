@@ -1,0 +1,54 @@
+{
+    "spezies": [
+        {
+            "anzahl": 12,
+            "bezeichnung": "Wolf",
+            "durchschnittsgewicht": 38.5,
+            "gefaehrdet": true,
+            "raubtier": true,
+            "rudelTier": true,
+            "tragzeit": 63,
+            "typ": "Saeugetier"
+        },
+        {
+            "anzahl": 53,
+            "bezeichnung": "Adler",
+            "fluegelspannweite": 2.1,
+            "flugreichweite": 300,
+            "gefaehrdet": true,
+            "raubtier": true,
+            "typ": "Vogel",
+            "zugvogel": false
+        },
+        {
+            "anzahl": 33,
+            "bezeichnung": "Eidechse",
+            "gefaehrdet": false,
+            "giftig": false,
+            "optimaleTemperatur": 28.5,
+            "raubtier": false,
+            "typ": "Reptil",
+            "wechselwarm": true
+        },
+        {
+            "anzahl": 23,
+            "bezeichnung": "Test Saeugtier 2nd",
+            "durchschnittsgewicht": 2222,
+            "gefaehrdet": true,
+            "raubtier": true,
+            "rudelTier": false,
+            "tragzeit": 33,
+            "typ": "Saeugetier"
+        },
+        {
+            "anzahl": 40,
+            "bezeichnung": "Test Reptil 1st",
+            "gefaehrdet": true,
+            "giftig": true,
+            "optimaleTemperatur": 30,
+            "raubtier": false,
+            "typ": "Reptil",
+            "wechselwarm": true
+        }
+    ]
+}

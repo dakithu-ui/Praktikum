@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>System</class>
+ <widget class="QMainWindow" name="System">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>667</width>
+    <height>279</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>System</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout" stretch="0,0">
+    <item>
+     <widget class="QLabel" name="label">
+      <property name="font">
+       <font>
+        <pointsize>14</pointsize>
+       </font>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LayoutDirection::LeftToRight</enum>
+      </property>
+      <property name="autoFillBackground">
+       <bool>false</bool>
+      </property>
+      <property name="text">
+       <string>NationalPark Managere</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QPushButton" name="pushButton">
+        <property name="text">
+         <string>Tier Verwaltung</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButton_2">
+        <property name="text">
+         <string>Personal Verwaltung</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>667</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuDatein">
+    <property name="title">
+     <string>JSON Datein</string>
+    </property>
+    <addaction name="actionTier_Laden_JSON"/>
+    <addaction name="actionTier_Speichern"/>
+    <addaction name="actionPersonal_Laden"/>
+    <addaction name="actionPersonal_Speichern"/>
+   </widget>
+   <addaction name="menuDatein"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionTier_Laden_JSON">
+   <property name="text">
+    <string>Tier Laden</string>
+   </property>
+  </action>
+  <action name="actionTier_Speichern">
+   <property name="text">
+    <string>Tier Speichern</string>
+   </property>
+  </action>
+  <action name="actionPersonal_Laden">
+   <property name="text">
+    <string>Personal Laden</string>
+   </property>
+  </action>
+  <action name="actionPersonal_Speichern">
+   <property name="text">
+    <string>Personal Speichern</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
